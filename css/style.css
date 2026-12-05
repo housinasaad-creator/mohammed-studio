@@ -272,3 +272,5 @@ main { animation: pagein .55s var(--ease) both; }
 
 /* وضع ليلي: أزرار الخطّ الخارجي ظاهرة على الخلفية الداكنة */
 .btn-line { background: transparent; color: var(--fg); border-color: var(--edge); box-shadow: 4px 4px 0 var(--sh); } .btn-line:hover { border-color: var(--coral); }
+
+.sr { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }

@@ -1,10 +1,10 @@
 /*
-  استوديو MOHAMMED: كل النصوص والروابط هنا. ثلاث لغات: ar / en / tr (الرمز code يظهر في مبدّل اللغة بحرفين لاتينيين).
-  الأعمال: WORKS (الترتيب والمجموعة والروابط)، وتفاصيل كل مشروع (صور وشرح) في cases.js.
+  MJH Code: كل النصوص والروابط هنا. ثلاث لغات: ar / en / tr (الرمز code يظهر في مبدّل اللغة بحرفين لاتينيين).
+  الأعمال: WORKS (الترتيب من الأهم إلى الأقل، والروابط)، وتفاصيل كل مشروع (صور وشرح) في cases.js.
   لا تقييمات ولا أرقام عملاء ولا أسماء منافسين: نضيف فقط ما هو حقيقي ومؤكَّد.
 */
 export const CONFIG = {
-  BRAND: 'MOHAMMED',
+  BRAND: 'MJH Code',
   CREDIT: 'Muhammed Elhuseyin',
   LINKEDIN: 'https://www.linkedin.com/in/muhammed-elhuseyin-702a5b213/',
   INSTAGRAM: 'https://www.instagram.com/mjh.6_6/',
@@ -15,24 +15,27 @@ export const CONFIG = {
   YEAR: 2026
 };
 
-/* url: null = لا رابط معاينة (يُخفى زر «افتح الموقع»). group: real = مشاريع حقيقية (لعملاء أو مشروع خاص)، show = نماذج وتجارب. wip = جارٍ العمل عليه. hidden = لا يظهر. year = سنة التنفيذ */
+/* url: null = لا رابط (يُخفى زر «افتح الموقع»): الأنظمة الخاصة (الشبكات، سما تدمر، النسيج الذهبي، AirControl) بلا روابط عامة عمداً.
+   الترتيب = ترتيب العرض من الأعلى للأسفل. desktop = برنامج أو نظام للكمبيوتر (بلا صورة جوال). wip = جارٍ العمل عليه. hidden = لا يظهر. year = سنة التنفيذ */
 export const WORKS = [
-  { id: 'mozaik', group: 'real', year: 2026, url: 'https://www.mozaikofset.com.tr/', tags: ['B2B', '3D', 'TR · EN · AR'] },
-  { id: 'sama', group: 'real', year: 2026, url: null, tags: ['AI', 'Live map', 'AR · TR · EN'] },
-  { id: 'chocolate', group: 'real', year: 2026, url: 'https://housinasaad-creator.github.io/mh-chocolate-site/', tags: ['3D', 'WhatsApp', 'Mobile'] },
-  { id: 'packaging', group: 'real', year: 2026, url: 'https://fortunepack.com.tr/', tags: ['3D fold', 'Box studio', 'TR · EN · AR'] },
-  { id: 'english', group: 'real', year: 2026, url: 'https://housinasaad-creator.github.io/english-learning-platform/', tags: ['Education', 'A1 → C1', 'Audio'] },
-  { id: 'tekton', group: 'show', year: 2026, wip: true, url: 'https://housinasaad-creator.github.io/tekton-construction-site/', tags: ['3D story', 'Site lab', 'AR · TR · EN'] },
-  { id: 'verdara', group: 'show', year: 2026, wip: true, url: 'https://housinasaad-creator.github.io/verdara-seeds-demo/', tags: ['3D', 'Catalogue', 'TR · EN · FR · AR'] },
-  { id: 'erp', group: 'show', year: 2026, url: null, tags: ['ERP', 'OEE', 'AR · EN · TR'] },
-  { id: 'perfume', group: 'show', year: 2026, url: 'https://housinasaad-creator.github.io/mohammed-perfume-site/', tags: ['3D', 'Store', 'AR · EN'] },
-  { id: 'hayyak', group: 'show', year: 2026, url: 'https://housinasaad-creator.github.io/hayyak-coffee-site/', tags: ['3D', 'Wholesale', 'AR · TR · EN'] },
-  { id: 'furniture', group: 'show', year: 2026, url: 'https://housinasaad-creator.github.io/mohammed-furniture-site/', tags: ['3D', 'Store', 'TR · EN · AR'] },
-  { id: 'khayt', group: 'show', year: 2026, url: 'https://housinasaad-creator.github.io/khayt-fashion-store/', tags: ['Flutter', 'Store', 'Mobile'] },
-  { id: 'hazem', group: 'show', year: 2026, url: 'https://housinasaad-creator.github.io/hazem-driving-school/', tags: ['5 languages', 'Video hero'] }
+  { id: 'mozaik', year: 2026, url: 'https://www.mozaikofset.com.tr/', tags: ['B2B', '3D', 'TR · EN · AR'] },
+  { id: 'ftth', year: 2026, url: null, desktop: true, tags: ['FTTH', 'GIS', 'AutoCAD · KMZ'] },
+  { id: 'aircontrol', year: 2026, url: null, desktop: true, tags: ['AI', 'Windows', 'AR · EN'] },
+  { id: 'sama', year: 2026, url: null, tags: ['AI', 'Live map', 'AR · TR · EN'] },
+  { id: 'erp', year: 2026, url: null, tags: ['ERP', 'OEE', 'AR · EN · TR'] },
+  { id: 'packaging', year: 2026, url: 'https://fortunepack.com.tr/', tags: ['3D fold', 'Box studio', 'TR · EN · AR'] },
+  { id: 'chocolate', year: 2026, url: 'https://housinasaad-creator.github.io/mh-chocolate-site/', tags: ['3D', 'WhatsApp', 'Mobile'] },
+  { id: 'english', year: 2026, url: 'https://housinasaad-creator.github.io/english-learning-platform/', tags: ['Education', 'A1 → C1', 'Audio'] },
+  { id: 'tekton', year: 2026, url: 'https://housinasaad-creator.github.io/tekton-construction-site/', tags: ['3D story', 'Site lab', 'AR · TR · EN'] },
+  { id: 'verdara', year: 2026, url: 'https://housinasaad-creator.github.io/verdara-seeds-demo/', tags: ['3D', 'Catalogue', 'TR · EN · FR · AR'] },
+  { id: 'perfume', year: 2026, url: 'https://housinasaad-creator.github.io/mohammed-perfume-site/', tags: ['3D', 'Store', 'AR · EN'] },
+  { id: 'hayyak', year: 2026, url: 'https://housinasaad-creator.github.io/hayyak-coffee-site/', tags: ['3D', 'Wholesale', 'AR · TR · EN'] },
+  { id: 'furniture', year: 2026, url: 'https://housinasaad-creator.github.io/mohammed-furniture-site/', tags: ['3D', 'Store', 'TR · EN · AR'] },
+  { id: 'khayt', year: 2026, url: 'https://housinasaad-creator.github.io/khayt-fashion-store/', tags: ['Flutter', 'Store', 'Mobile'] },
+  { id: 'hazem', year: 2026, url: 'https://housinasaad-creator.github.io/hazem-driving-school/', tags: ['5 languages', 'Video hero'] }
 ];
 /* المشاريع المعروضة في الصفحة الرئيسية قبل زر "المزيد" */
-export const FEATURED = ['mozaik', 'sama'];
+export const FEATURED = ['mozaik', 'ftth', 'aircontrol', 'sama', 'erp', 'packaging'];
 
 /* أنشطة "ما نشاطك؟": ex = مثال حقيقي من أعمالنا (يُعرض فقط حيث يوجد مثال مناسب) */
 export const PICK = [
@@ -48,15 +51,15 @@ export const PICK = [
 export const T = {
   ar: {
     dir: 'ltr', lang: 'ar', code: 'AR', name: 'العربية',
-    title: 'MOHAMMED · مواقع تُبهر من أول نظرة',
-    desc: 'نبني لنشاطك موقعاً بتصميم خاص وحركة وثلاثي الأبعاد، سريعاً وسلساً على كل الأجهزة، وزبونك يصلك على واتساب. بسعر موقع عادي.',
+    title: 'MJH Code · وكالة رقمية: مواقع وأنظمة وتطبيقات',
+    desc: 'MJH Code وكالة رقمية في غازي عنتاب بقيادة محمد: مواقع بتصميم خاص وحركة وثلاثي الأبعاد، وأنظمة إدارة وتطبيقات، سريعة على كل الأجهزة، وزبونك يصلك على واتساب.',
     skip: 'تخطَّ إلى المحتوى',
-    nav: { works: 'مشاريعي', why: 'لماذا نحن', services: 'ما نقدّمه', about: 'من نحن', contact: 'تواصل' },
+    nav: { works: 'المشاريع', why: 'لماذا نحن', services: 'ما نقدّمه', about: 'من نحن', contact: 'تواصل' },
     cta: 'اطلب موقعك', up: 'إلى أعلى الصفحة', menu: 'القائمة',
     hero: {
-      scroll: 'مرّر لتستكشف', cta2: 'شاهد مشاريعي',
+      scroll: 'مرّر لتستكشف', cta2: 'شاهد مشاريعنا',
       ch: [
-        ['استوديو ويب · غازي عنتاب', 'موقعٌ يجعل الناس تتوقف لتنظر.', 'تصميم خاص وحركة حقيقية وثلاثي الأبعاد، يُبنى بسرعة ويعمل بسلاسة على الجوال والكمبيوتر.'],
+        ['وكالة رقمية · غازي عنتاب', 'موقعٌ يجعل الناس تتوقف لتنظر.', 'تصميم خاص وحركة حقيقية وثلاثي الأبعاد، يُبنى بسرعة ويعمل بسلاسة على الجوال والكمبيوتر.'],
         ['٠١ · التصميم', 'يُصمَّم لأجلك، لا قالب جاهز.', 'لكل موقع شكله وحركته وشخصيته، فيتذكّر الزبون نشاطك.'],
         ['٠٢ · السرعة', 'سريع وسلس على كل الأجهزة.', 'لا يُحمَّل إلا ما تراه، فتفتح الصفحة بسرعة وتبقى سلسة على الجوال والكمبيوتر.'],
         ['٠٣ · الطلبات', 'وزبونك يصلك على واتساب.', 'لمسة واحدة تصلك منها رسالة جاهزة بطلبه أو سؤاله، بدون بوابة دفع معقّدة.']
@@ -66,7 +69,7 @@ export const T = {
     pick: {
       kicker: 'اقتراح سريع', h2: 'ما نشاطك؟', sub: 'اختر نشاطك لنقترح عليك شكل الموقع المناسب.',
       build: 'نقترح لك', pkg: 'الباقة', cta: 'ابدأ الحديث على واتساب', example: 'شاهد مثالاً',
-      waMsg: 'مرحباً، أرغب بموقع {x}. أرسلت لكم من صفحة MOHAMMED.',
+      waMsg: 'مرحباً، أرغب بموقع {x}. أرسلت لكم من صفحة MJH Code.',
       items: {
         food: ['مطعم أو مقهى', 'موقع يفتح الشهية ويستقبل الطلبات', ['قائمة طعام بصور جميلة تُفتح بسرعة على الجوال', 'زر طلب برسالة واتساب جاهزة', 'الموقع والمواعيد وطريق الوصول'], 'متجر بطلب عبر واتساب', 'لمطعم أو مقهى'],
         clinic: ['عيادة أو مركز طبي', 'موقع يطمئن المراجع ويحجز له موعداً', ['الخدمات والفريق بتصميم نظيف وهادئ', 'حجز موعد: يختار الزبون الخدمة والوقت وتصلك رسالة جاهزة', 'بعدة لغات إن أردت'], 'موقع صغير + حجز المواعيد', 'لعيادة أو مركز طبي'],
@@ -76,25 +79,26 @@ export const T = {
         edu: ['مدرسة أو تعليم', 'موقع يشرح ويسجّل', ['عدة لغات ودروس وتسجيل', 'فيديو أو صور تعرّف بمدرستك', 'تواصل مباشر على واتساب'], 'موقع صغير', 'لمدرسة أو مركز تعليمي']
       }
     },
-    featured: { kicker: 'من أعمالنا', h2: 'مشروعان نعتزّ بهما', more: 'كل مشاريعي' },
+    featured: { kicker: 'من أعمالنا', h2: 'مشاريع نعتزّ بها', more: 'كل المشاريع' },
     works: {
-      kicker: 'مشاريعي', h2: 'كل ما بنيناه، بحركته الحقيقية', lead: 'مرّر فوق أي مشروع لترى لقطات سريعة من داخله، ثم اضغط «المزيد» لتقرأ قصته وترى صوره.',
-      groups: { real: 'مشاريع حقيقية', show: 'نماذج وتجارب' },
-      open: 'افتح الموقع', more: 'المزيد', wip: 'جارٍ العمل عليه، لم ينتهِ بعد', filters: { all: 'الكل', real: 'مشاريع حقيقية', show: 'نماذج وتجارب' },
+      kicker: 'المشاريع', h2: 'كل ما بنيناه، بحركته الحقيقية', lead: 'مرّر فوق أي مشروع لترى لقطات سريعة من داخله، ثم اضغط «المزيد» لتقرأ قصته وترى صوره.',
+      open: 'افتح الموقع', more: 'المزيد', wip: 'جارٍ العمل عليه، لم ينتهِ بعد',
       items: {
         mozaik: ['Mozaik Ofset', 'شركة تغليف وطباعة، غازي عنتاب', 'موقع تعريفي وكتالوج منتجات لشركة B2B: عرض ثلاثي الأبعاد للعلب، طلب عرض سعر، وثلاث لغات.'],
+        ftth: ['شبكات الألياف · مخطِّط شبكات FTTH لمدينة حمص', 'نظام لتخطيط شبكات الاتصالات · حمص', 'نظام على الويب لتخطيط شبكات الألياف الضوئية في أحياء حمص: ترقيم المباني والبيوت، وصناديق التوزيع، والأنابيب والكابلات، وتصميم آلي للحي، وحساب قوة الإشارة، وتقرير بالكميات والتكاليف، وتصدير إلى AutoCAD وGoogle Earth.'],
+        aircontrol: ['MJH AirControl · الكمبيوتر بحركة اليد', 'برنامج ويندوز بالذكاء الاصطناعي', 'برنامج يتحكم بالكمبيوتر بحركات اليد أمام الكاميرا: الماوس يتبع كفّ اليد، وإغلاق الكف ضغطة، وإغلاقه مطوّلاً سحب، واليد الثانية بإشارات للصوت والتشغيل. كل المعالجة داخل الجهاز، ولا يُحفظ أي فيديو.'],
         sama: ['سما تدمر · مدينة ترى طرقها بعين الذكاء الاصطناعي', 'تطبيق ولوحة تحكم بالذكاء الاصطناعي · تدمر', 'تطبيق للمتطوعين فيه ذكاء اصطناعي داخل الهاتف يقترح الحفر والمطبات والشقوق دون إنترنت، ويصل كل بلاغ بصورته وموقعه إلى لوحة تحكم مباشرة: خريطة وفلاتر وتقارير PDF وإشعارات تيليغرام.'],
-        erp: ['النسيج الذهبي · مصنع الملابس على شاشة واحدة', 'نظام إدارة إنتاج لمصنع ملابس', 'نظام ERP لإدارة مصنع ملابس: أرقام اليوم، وكفاءة آلات الخياطة (OEE)، وخط الإنتاج بمراحله، ومستودع قماش ينبّه عند انخفاض المخزون، وتقارير شهرية. بثلاث صلاحيات وثلاث لغات، وببيانات تجريبية.'],
+        erp: ['النسيج الذهبي · مصنع الملابس على شاشة واحدة', 'نظام إدارة إنتاج لمصنع ملابس', 'نظام ERP لإدارة مصنع ملابس: أرقام اليوم، وكفاءة آلات الخياطة (OEE)، وخط الإنتاج بمراحله، ومستودع قماش ينبّه عند انخفاض المخزون، وتقارير شهرية. بثلاث صلاحيات وثلاث لغات.'],
         chocolate: ['MH Chocolate', 'صانعة شوكولا منزلية، غازي عنتاب', 'قطع شوكولا ثلاثية الأبعاد تُدار بالسحب، وتصميم خاص للطلب، وسلة تنتهي برسالة واتساب جاهزة. يعمل بسلاسة على الجوال.'],
         packaging: ['موقع مصنّع تغليف', 'كرتون مضلّع، غازي عنتاب', 'موقع بثلاث لغات: علبة تنطوي أمامك مع التمرير، ومولّد قالب قصّ حيّ بمقاساتك، وكتالوج منتجات، وطلب عرض سعر عبر واتساب. التجربة الكاملة على الكمبيوتر.'],
         english: ['منصة تعلّم الإنجليزية', 'منصة تعليمية، مشروعنا الخاص', 'منصة لتعلّم الإنجليزية بالعربية من A1 إلى C1: شرح للقواعد بالعربي، تمارين تفاعلية، وتسجيلات صوتية.'],
-        tekton: ['TEKTON · تكتون', 'موقع شركة إنشاءات', 'قصة بالتمرير من مخطط مرسوم إلى مبنى مضيء: البرج يرتفع تحت رافعة، والخرسانة تُعالَج وتُكسر، وطبقات أشعة، وطاولة مجسّمات ومختبر موقع. ما زال قيد العمل. التجربة الكاملة على الكمبيوتر.'],
-        verdara: ['VERDARA · فيردارا', 'نموذج شركة بذور بالجملة', 'معرض ثلاثي الأبعاد لأنواع البذور والحبوب: بذرة تنفتح مع التمرير إلى جذور فساق فحصاد، وكتالوج من 427 صنفاً يتبدّل مع موسم السنة، وطلب سعر عبر واتساب. بأربع لغات. ما زال قيد العمل، والأسماء والأصناف مؤقتة. التجربة الكاملة على الكمبيوتر.'],
-        perfume: ['MOHAMMED Parfum', 'نموذج متجر عطور', 'قصة متجر بتجربة ثلاثية الأبعاد: زجاجات حقيقية الإضاءة، وجو لكل عطر، ومدّة العطر على الجلد، وسلة. التجربة الكاملة على الكمبيوتر.'],
-        hayyak: ['HAYYAK · حيّاك', 'نموذج محمصة قهوة', 'رحلة قهوة ثلاثية الأبعاد: من حبّة الهيل إلى البنّ والتحميص والطحن، والدلّة على الجمر، وفنجان يُهَزّ. بالعربية والتركية والإنجليزية. التجربة الكاملة على الكمبيوتر.'],
-        furniture: ['MOHAMMED Mobilia', 'نموذج موقع أثاث', 'جولة ثلاثية الأبعاد في بيت يتغيّر مع ساعات اليوم: الشمس تعبر النوافذ، والقطع تُبنى أمامك، ويتبدّل القماش والخشب مباشرة. التجربة الكاملة على الكمبيوتر.'],
-        khayt: ['Khayt · خيط', 'نموذج متجر أزياء', 'متجر خفيف وجميل يتلوّن مع القطعة المختارة، مبني بـ Flutter ويعمل بسرعة على الجوال.'],
-        hazem: ['موقع مدرسة قيادة', 'نموذج موقع بخمس لغات', 'موقع لمدرسة قيادة بالعربية والألمانية وغيرها: فيديو بالواجهة، دروس، ونظام تسجيل.']
+        tekton: ['TEKTON · تكتون', 'موقع شركة إنشاءات', 'قصة بالتمرير من مخطط مرسوم إلى مبنى مضيء: البرج يرتفع تحت رافعة، والخرسانة تُعالَج وتُكسر، وطبقات أشعة، وطاولة مجسّمات ومختبر موقع. التجربة الكاملة على الكمبيوتر.'],
+        verdara: ['VERDARA · فيردارا', 'شركة بذور بالجملة', 'معرض ثلاثي الأبعاد لأنواع البذور والحبوب: بذرة تنفتح مع التمرير إلى جذور فساق فحصاد، وكتالوج من 427 صنفاً يتبدّل مع موسم السنة، وطلب سعر عبر واتساب. بأربع لغات. التجربة الكاملة على الكمبيوتر.'],
+        perfume: ['MOHAMMED Parfum', 'متجر عطور', 'قصة متجر بتجربة ثلاثية الأبعاد: زجاجات حقيقية الإضاءة، وجو لكل عطر، ومدّة العطر على الجلد، وسلة. التجربة الكاملة على الكمبيوتر.'],
+        hayyak: ['HAYYAK · حيّاك', 'محمصة قهوة', 'رحلة قهوة ثلاثية الأبعاد: من حبّة الهيل إلى البنّ والتحميص والطحن، والدلّة على الجمر، وفنجان يُهَزّ. بالعربية والتركية والإنجليزية. التجربة الكاملة على الكمبيوتر.'],
+        furniture: ['MOHAMMED Mobilia', 'موقع أثاث', 'جولة ثلاثية الأبعاد في بيت يتغيّر مع ساعات اليوم: الشمس تعبر النوافذ، والقطع تُبنى أمامك، ويتبدّل القماش والخشب مباشرة. التجربة الكاملة على الكمبيوتر.'],
+        khayt: ['Khayt · خيط', 'متجر أزياء', 'متجر خفيف وجميل يتلوّن مع القطعة المختارة، مبني بـ Flutter ويعمل بسرعة على الجوال.'],
+        hazem: ['موقع مدرسة قيادة', 'موقع بخمس لغات', 'موقع لمدرسة قيادة بالعربية والألمانية وغيرها: فيديو بالواجهة، دروس، ونظام تسجيل.']
       }
     },
     demos: {
@@ -132,11 +136,21 @@ export const T = {
       promise: 'أي استفسار نردّ عليه مهما كان صغيراً.'
     },
     about: {
-      kicker: 'من نحن', h2: 'خلف MOHAMMED',
-      p: ['استوديو MOHAMMED صغير في غازي عنتاب، يقوده Muhammed Elhuseyin. نبني المواقع السريعة بتصميم خاص، وإلى جانبها نعمل على تطبيقات الهواتف بـ Flutter وأنظمة إدارة للأعمال وأنظمة حجز المواعيد.',
-        'يهمّنا كثيراً أن تكون التجربة سلسة والواجهة مريحة وجميلة (UI / UX)، لأن زبونك يحكم على نشاطك في ثوانٍ على جواله. لذلك نعتني بالتفاصيل الصغيرة: السرعة، الحركة، الألوان، وسهولة الوصول إليك.'],
-      role: 'مطوّر ومصمّم، غازي عنتاب',
-      chips: ['مواقع بتصميم خاص', 'تطبيقات هواتف (Flutter)', 'ثلاثي الأبعاد على الويب', 'أنظمة إدارة للأعمال', 'أنظمة حجز مواعيد', 'UI / UX']
+      kicker: 'من نحن', h1: 'وكالة رقمية بقيادة محمد',
+      lead: 'MJH Code وكالة رقمية في غازي عنتاب، يقودها محمد ومعه فريق من الأصدقاء. نبني المواقع والأنظمة والتطبيقات، ونقف مع صاحب المشروع من الفكرة حتى التسليم وبعده.',
+      videoT: 'تعرّف علينا في دقيقة', videoP: 'فيديو قصير صنعناه بأنفسنا: من نحن، وماذا نقدّم، ولماذا نعمل بهذه الطريقة.',
+      storyT: 'قصتنا',
+      p: ['بدأت MJH Code مجموعةَ أصدقاء يجمعهم شغف البرمجة، ثم صارت وكالة رقمية تعمل أونلاين من غازي عنتاب. في الفريق خبرة قوية في هندسة البرمجيات، وإلى جانبها اختصاصات تكمّلها: المونتاج وصناعة الفيديو، والتسويق الرقمي.',
+        'نبني مواقع بتصميم خاص وحركة حقيقية وثلاثي الأبعاد، ومتاجر تصلك طلباتها على واتساب، وأنظمة إدارة للمصانع والشركات، وتطبيقات للجوال والكمبيوتر، وأنظمة هندسية مثل تخطيط شبكات الألياف الضوئية، وبرامج تعمل بالذكاء الاصطناعي.',
+        'نؤمن أن النصيحة الصادقة تأتي قبل البيع: ننبّه صاحب المشروع إلى الأخطاء الشائعة قبل أن يدفع ثمنها، ونقول له ما يجب أن يسأله لأي مبرمج، ونشرح كل خطوة بلغة بسيطة.',
+        'ويهمّنا كثيراً أن تكون التجربة سلسة والواجهة مريحة وجميلة (UI / UX)، لأن زبونك يحكم على نشاطك في ثوانٍ على جواله. لذلك نعتني بالتفاصيل الصغيرة: السرعة، والحركة، والألوان، وسهولة الوصول إليك.'],
+      valuesT: 'كيف نعمل',
+      values: [['النصيحة قبل البيع', 'نقول لك ما يناسب نشاطك فعلاً، حتى لو كان أبسط وأرخص مما طلبت.'], ['كود مكتوب لك', 'لا قوالب جاهزة: كل مشروع يُبنى ليكون خفيفاً وسريعاً وقابلاً للتطوير.'], ['وضوح كامل', 'سعر واضح ومراحل واضحة، والنطاق والمحتوى ملكك.'], ['معك بعد التسليم', 'نرد على كل استفسار مهما كان صغيراً، قبل التسليم وبعده.']],
+      servT: 'ما نبنيه',
+      chips: ['مواقع بتصميم خاص', 'متاجر بطلب عبر واتساب', 'ثلاثي الأبعاد على الويب', 'أنظمة إدارة للأعمال', 'تطبيقات جوال (Flutter)', 'برامج بالذكاء الاصطناعي', 'أنظمة هندسية وخرائط', 'مونتاج وفيديو', 'تسويق رقمي', 'UI / UX'],
+      leadT: 'قائد الفريق', role: 'المؤسس وقائد الفريق · غازي عنتاب',
+      workT: 'من أعمالنا', ctaT: 'عندك فكرة أو مشروع؟', ctaP: 'اكتب لنا سطراً واحداً، ونرد بفكرة واضحة وسعر واضح، بدون التزام.',
+      title: 'من نحن · MJH Code', desc: 'تعرّف على MJH Code: وكالة رقمية في غازي عنتاب بقيادة محمد، تبني المواقع والأنظمة والتطبيقات، مع فيديو قصير عن الفريق.'
     },
     services: {
       kicker: 'ما نقدّمه', h2: 'من صفحة واحدة إلى متجر',
@@ -145,17 +159,17 @@ export const T = {
         ['موقع صغير', 'عدة صفحات (من نحن، الخدمات، المعرض، التواصل) بتصميم يشبه هويتك.'],
         ['متجر بطلب عبر واتساب', 'منتجاتك مع سلة بسيطة تصلك منها رسالة جاهزة بالطلب، بدون بوابة دفع معقّدة.'],
         ['عرض ثلاثي الأبعاد', 'منتجك يدور أمام الزبون على صفحتك. للأنشطة التي تُباع بالصورة.'],
-        ['أنظمة حجز المواعيد', 'نموذج حجز لعيادتك أو مكتبك أو صالونك: يختار الزبون الخدمة والوقت وتصلك رسالة جاهزة على واتساب.']
+        ['أنظمة حجز المواعيد', 'صفحة حجز لعيادتك أو مكتبك أو صالونك: يختار الزبون الخدمة والوقت وتصلك رسالة جاهزة على واتساب.']
       ]
     },
     contact: {
       kicker: 'تواصل', h2: 'احكِ لنا عن نشاطك', lead: 'أرسل رسالة قصيرة عن نشاطك، ونرد بفكرة واضحة لموقعك بدون التزام.',
-      linkedin: 'لينكدإن', instagram: 'انستغرام', wa: 'راسلنا على واتساب', waTip: 'اكتب لنا', waMsg: 'مرحباً، أرغب بموقع لنشاطي. أرسلت لكم من صفحة MOHAMMED.'
+      linkedin: 'لينكدإن', instagram: 'انستغرام', wa: 'راسلنا على واتساب', waTip: 'اكتب لنا', waMsg: 'مرحباً، أرغب بموقع لنشاطي. أرسلت لكم من صفحة MJH Code.'
     },
     footer: { tag: 'مواقع تُبهر من أول نظرة.', rights: 'جميع الحقوق محفوظة', credit: 'تصميم وتطوير' },
-    list: { kicker: 'مشاريعي', h2: 'كل المشاريع', back: 'الرئيسية', empty: '' },
+    list: { kicker: 'المشاريع', h2: 'كل المشاريع', back: 'الرئيسية', empty: '' },
     case: {
-      back: 'كل المشاريع', open: 'افتح الموقع', ask: 'أريد موقعاً مثل هذا', real: 'مشروع حقيقي', show: 'نموذج وتجربة', wip: 'جارٍ العمل عليه، لم ينتهِ بعد',
+      back: 'كل المشاريع', open: 'افتح الموقع', ask: 'أريد موقعاً مثل هذا', wip: 'جارٍ العمل عليه، لم ينتهِ بعد',
       facts: { type: 'النوع', year: 'السنة', role: 'دورنا', langs: 'اللغات', stack: 'التقنيات' }, role: 'تصميم وبرمجة',
       about: 'عن المشروع', inside: 'ماذا بداخله', phones: 'على الجوال', highlights: 'أبرز ما فيه', more: 'مشروع آخر', prev: 'السابق', next: 'التالي',
       ctaT: 'هل تريد موقعاً بهذا المستوى؟', ctaP: 'أخبرنا عن نشاطك ونردّ بفكرة واضحة وسعر واضح، بدون التزام.', close: 'إغلاق', kinds: { motion: 'حركة', model: 'ثلاثي الأبعاد', cursor: 'المؤشر', ui: 'الواجهة', lang: 'اللغات', phone: 'الجوال' },
@@ -165,15 +179,15 @@ export const T = {
 
   en: {
     dir: 'ltr', lang: 'en', code: 'EN', name: 'English',
-    title: 'MOHAMMED · Websites that wow at first sight',
-    desc: 'We build custom websites with motion and 3D, fast and smooth on every device, with customers reaching you on WhatsApp. At the price of an ordinary site.',
+    title: 'MJH Code · Digital agency: websites, systems and apps',
+    desc: 'MJH Code is a digital agency in Gaziantep led by Mohammed: custom websites with motion and 3D, business systems and apps, fast on every device, with customers reaching you on WhatsApp.',
     skip: 'Skip to content',
-    nav: { works: 'My projects', why: 'Why us', services: 'What we do', about: 'About', contact: 'Contact' },
+    nav: { works: 'Projects', why: 'Why us', services: 'What we do', about: 'About', contact: 'Contact' },
     cta: 'Get your website', up: 'Back to top', menu: 'Menu',
     hero: {
-      scroll: 'Scroll to explore', cta2: 'See my projects',
+      scroll: 'Scroll to explore', cta2: 'See our projects',
       ch: [
-        ['Web studio · Gaziantep', 'A website that makes people stop and look.', 'Custom design, real motion and 3D, built fast and smooth for phones and desktops.'],
+        ['Digital agency · Gaziantep', 'A website that makes people stop and look.', 'Custom design, real motion and 3D, built fast and smooth for phones and desktops.'],
         ['01 · Design', 'Designed for you. Never a template.', 'Every site gets its own look, motion and personality, so customers remember your business.'],
         ['02 · Speed', 'Fast and smooth on every device.', 'Only what you see is loaded, so pages open quickly and stay smooth on phones and desktops.'],
         ['03 · Orders', 'And customers reach you on WhatsApp.', 'One tap sends you a ready message with their order or question. No complicated payment gateway.']
@@ -183,7 +197,7 @@ export const T = {
     pick: {
       kicker: 'Quick idea', h2: 'What is your business?', sub: 'Pick your business and we suggest the right kind of site.',
       build: 'We suggest', pkg: 'Package', cta: 'Start on WhatsApp', example: 'See an example',
-      waMsg: 'Hello, I would like a website {x}. I wrote from the MOHAMMED page.',
+      waMsg: 'Hello, I would like a website {x}. I wrote from the MJH Code page.',
       items: {
         food: ['Restaurant or café', 'A site that opens the appetite and takes orders', ['A menu with beautiful photos that opens fast on phones', 'An order button with a ready WhatsApp message', 'Location, opening hours and directions'], 'Store with WhatsApp orders', 'for a restaurant or café'],
         clinic: ['Clinic or medical centre', 'A site that reassures patients and books them in', ['Services and team in a clean, calm design', 'Booking: the customer picks the service and time and a ready message reaches you', 'In several languages if you want'], 'Small website + booking', 'for a clinic or medical centre'],
@@ -193,25 +207,26 @@ export const T = {
         edu: ['School or education', 'A site that explains and enrols', ['Several languages, lessons and sign-up', 'Video or photos that introduce your school', 'Direct contact on WhatsApp'], 'Small website', 'for a school or training centre']
       }
     },
-    featured: { kicker: 'Selected work', h2: 'Two projects we are proud of', more: 'All my projects' },
+    featured: { kicker: 'Selected work', h2: 'Projects we are proud of', more: 'All projects' },
     works: {
-      kicker: 'My projects', h2: 'Everything we built, in real motion', lead: 'Hover any project for a quick look inside, then press “More” to read its story and see its pictures.',
-      groups: { real: 'Real projects', show: 'Showcases and experiments' },
-      open: 'Open the site', more: 'More', wip: 'Work in progress, not finished yet', filters: { all: 'All', real: 'Real projects', show: 'Showcases' },
+      kicker: 'Projects', h2: 'Everything we built, in real motion', lead: 'Hover any project for a quick look inside, then press “More” to read its story and see its pictures.',
+      open: 'Open the site', more: 'More', wip: 'Work in progress, not finished yet',
       items: {
         mozaik: ['Mozaik Ofset', 'Packaging and printing company, Gaziantep', 'A company site and product catalogue for a B2B business: 3D box viewer, quote requests and three languages.'],
+        ftth: ['Fibre networks · An FTTH planner for Homs', 'Telecom network planning system · Homs', 'A web system for planning fibre-optic networks across the neighbourhoods of Homs: building and house numbering, distribution boxes, ducts and cables, automatic design for a whole area, signal-loss calculation, a bill of quantities with costs, and export to AutoCAD and Google Earth.'],
+        aircontrol: ['MJH AirControl · The computer by hand', 'AI-powered Windows app', 'An app that controls the computer with hand gestures in front of the camera: the mouse follows your palm, closing the hand clicks, a long close drags, and the other hand gives signs for volume and playback. Everything runs on the device and no video is stored.'],
         sama: ['Sama Tadmor · A city that sees its roads through AI eyes', 'AI app and control panel · Tadmur', 'A volunteers’ app where an AI inside the phone suggests potholes, bumps and cracks with no internet. Each report reaches a live control panel with its photo and location: a map, filters, PDF reports and Telegram alerts.'],
-        erp: ['Golden Weave · A whole garment factory on one screen', 'Production management system for a garment factory', 'An ERP for running a garment factory: today’s numbers, sewing-machine efficiency (OEE), a production line with stages, a fabric warehouse that warns when stock runs low, and monthly reports. Three roles, three languages, sample data.'],
+        erp: ['Golden Weave · A whole garment factory on one screen', 'Production management system for a garment factory', 'An ERP for running a garment factory: today’s numbers, sewing-machine efficiency (OEE), a production line with stages, a fabric warehouse that warns when stock runs low, and monthly reports. Three roles and three languages.'],
         chocolate: ['MH Chocolate', 'Home chocolatier, Gaziantep', 'Draggable 3D chocolate pieces, a custom order builder and a bag that ends in a ready WhatsApp message. Runs smoothly on phones.'],
         packaging: ['Packaging manufacturer website', 'Corrugated packaging, Gaziantep', 'A three-language site: a box that folds as you scroll, a live die-line generator with your own dimensions, a product catalogue and a WhatsApp quote request. Best on desktop.'],
         english: ['English Learning Platform', 'Education platform, our own project', 'An English-learning site for Arabic speakers from A1 to C1: grammar explained in Arabic, interactive exercises and audio recordings.'],
-        tekton: ['TEKTON · تكتون', 'Construction company website', 'A scroll story from a drawn plan to a lit building: the tower rises under a crane, concrete cures and is crushed, X-ray layers, a model table and a site lab. Still being built. Best on desktop.'],
-        verdara: ['VERDARA · فيردارا', 'Wholesale seed company concept', 'A 3D showcase of seeds and grains: a seed opens as you scroll into roots, a shoot and a harvest, a catalogue of 427 varieties that follows the season, and price requests over WhatsApp. In four languages. Still being built; names and varieties are placeholders. Best experienced on a computer.'],
-        perfume: ['MOHAMMED Parfum', 'Fragrance store concept', 'A store story with a 3D experience: realistically lit bottles, a mood per scent, how long the scent lasts on skin, and a bag. Best on desktop.'],
-        hayyak: ['HAYYAK · حيّاك', 'Coffee roaster concept', 'A 3D coffee journey: cardamom to bean, roast, grind, the dallah on the embers and a cup you can shake. In Arabic, Turkish and English. Best on desktop.'],
-        furniture: ['MOHAMMED Mobilia', 'Furniture store concept', 'A 3D walk through a home that changes with the hours of the day: sun crossing the windows, pieces that build themselves in front of you, and live fabric and wood swaps. Best on desktop.'],
-        khayt: ['Khayt · خيط', 'Fashion store concept', 'A light, beautiful store that recolours with the chosen piece, built with Flutter and fast on phones.'],
-        hazem: ['Driving school website', 'A five-language concept', 'A driving school site in Arabic, German and more: video hero, lessons and a sign-up system.']
+        tekton: ['TEKTON · تكتون', 'Construction company website', 'A scroll story from a drawn plan to a lit building: the tower rises under a crane, concrete cures and is crushed, X-ray layers, a model table and a site lab. Best on desktop.'],
+        verdara: ['VERDARA · فيردارا', 'Wholesale seed company', 'A 3D showcase of seeds and grains: a seed opens as you scroll into roots, a shoot and a harvest, a catalogue of 427 varieties that follows the season, and price requests over WhatsApp. In four languages. Best experienced on a computer.'],
+        perfume: ['MOHAMMED Parfum', 'Fragrance store', 'A store story with a 3D experience: realistically lit bottles, a mood per scent, how long the scent lasts on skin, and a bag. Best on desktop.'],
+        hayyak: ['HAYYAK · حيّاك', 'Coffee roaster', 'A 3D coffee journey: cardamom to bean, roast, grind, the dallah on the embers and a cup you can shake. In Arabic, Turkish and English. Best on desktop.'],
+        furniture: ['MOHAMMED Mobilia', 'Furniture store', 'A 3D walk through a home that changes with the hours of the day: sun crossing the windows, pieces that build themselves in front of you, and live fabric and wood swaps. Best on desktop.'],
+        khayt: ['Khayt · خيط', 'Fashion store', 'A light, beautiful store that recolours with the chosen piece, built with Flutter and fast on phones.'],
+        hazem: ['Driving school website', 'A five-language website', 'A driving school site in Arabic, German and more: video hero, lessons and a sign-up system.']
       }
     },
     demos: {
@@ -249,11 +264,21 @@ export const T = {
       promise: 'Any inquiry gets an answer, however small.'
     },
     about: {
-      kicker: 'About', h2: 'Behind MOHAMMED',
-      p: ['MOHAMMED is a small studio in Gaziantep led by Muhammed Elhuseyin. We build fast websites with a custom design, and alongside them we work on mobile apps with Flutter, management systems for businesses and appointment booking systems.',
+      kicker: 'About', h1: 'A digital agency led by Mohammed',
+      lead: 'MJH Code is a digital agency in Gaziantep, led by Mohammed together with a team of friends. We build websites, systems and apps, and we stay with the business owner from the first idea to delivery and beyond.',
+      videoT: 'Meet us in one minute', videoP: 'A short film we made ourselves: who we are, what we do, and why we work this way.',
+      storyT: 'Our story',
+      p: ['MJH Code started as a group of friends who share a passion for programming, and grew into a digital agency working online from Gaziantep. The team has strong experience in software engineering, alongside the skills that complete it: video editing and production, and digital marketing.',
+        'We build custom websites with real motion and 3D, stores whose orders reach you on WhatsApp, management systems for factories and companies, apps for phones and computers, engineering systems such as fibre-optic network planning, and AI-powered software.',
+        'We believe honest advice comes before selling: we warn business owners about common mistakes before they pay for them, tell them what to ask any developer, and explain every step in plain words.',
         'We care a lot about a smooth experience and an interface that is comfortable and beautiful (UI / UX), because your customer judges your business in seconds on their phone. So we sweat the small things: speed, motion, colour and how easily people can reach you.'],
-      role: 'Developer & designer, Gaziantep',
-      chips: ['Custom websites', 'Mobile apps (Flutter)', '3D on the web', 'Business systems', 'Booking systems', 'UI / UX']
+      valuesT: 'How we work',
+      values: [['Advice before selling', 'We tell you what really fits your business, even when it is simpler and cheaper than what you asked for.'], ['Code written for you', 'No templates: every project is built to be light, fast and easy to grow.'], ['Full clarity', 'A clear price and clear stages, and your domain and content are yours.'], ['With you after delivery', 'Every question gets an answer, however small, before and after delivery.']],
+      servT: 'What we build',
+      chips: ['Custom websites', 'Stores with WhatsApp orders', '3D on the web', 'Business systems', 'Mobile apps (Flutter)', 'AI-powered software', 'Engineering systems and maps', 'Video editing', 'Digital marketing', 'UI / UX'],
+      leadT: 'Team lead', role: 'Founder and team lead · Gaziantep',
+      workT: 'Selected work', ctaT: 'Have an idea or a project?', ctaP: 'Write us one line and we reply with a clear idea and a clear price, no obligation.',
+      title: 'About · MJH Code', desc: 'Meet MJH Code: a digital agency in Gaziantep led by Mohammed that builds websites, systems and apps, with a short film about the team.'
     },
     services: {
       kicker: 'What we do', h2: 'From one page to a store',
@@ -267,12 +292,12 @@ export const T = {
     },
     contact: {
       kicker: 'Contact', h2: 'Tell us about your business', lead: 'Send a short note about your business and we reply with a clear idea for your site, no obligation.',
-      linkedin: 'LinkedIn', instagram: 'Instagram', wa: 'Message us on WhatsApp', waTip: 'Message us', waMsg: 'Hello, I would like a website for my business. I wrote from the MOHAMMED page.'
+      linkedin: 'LinkedIn', instagram: 'Instagram', wa: 'Message us on WhatsApp', waTip: 'Message us', waMsg: 'Hello, I would like a website for my business. I wrote from the MJH Code page.'
     },
     footer: { tag: 'Websites that wow at first sight.', rights: 'All rights reserved', credit: 'Designed & developed by' },
-    list: { kicker: 'My projects', h2: 'All projects', back: 'Home', empty: '' },
+    list: { kicker: 'Projects', h2: 'All projects', back: 'Home', empty: '' },
     case: {
-      back: 'All projects', open: 'Open the site', ask: 'I want a site like this', real: 'Real project', show: 'Showcase', wip: 'Work in progress, not finished yet',
+      back: 'All projects', open: 'Open the site', ask: 'I want a site like this', wip: 'Work in progress, not finished yet',
       facts: { type: 'Type', year: 'Year', role: 'Our role', langs: 'Languages', stack: 'Built with' }, role: 'Design and development',
       about: 'About the project', inside: 'What is inside', phones: 'On phones', highlights: 'Highlights', more: 'More projects', prev: 'Previous', next: 'Next',
       ctaT: 'Want a site at this level?', ctaP: 'Tell us about your business and we reply with a clear idea and a clear price, no obligation.', close: 'Close', kinds: { motion: 'Motion', model: '3D model', cursor: 'Cursor', ui: 'Interface', lang: 'Languages', phone: 'Mobile' },
@@ -282,15 +307,15 @@ export const T = {
 
   tr: {
     dir: 'ltr', lang: 'tr', code: 'TR', name: 'Türkçe',
-    title: 'MOHAMMED · İlk bakışta etkileyen web siteleri',
-    desc: "İşletmeniz için özel tasarım, hareket ve 3D ile hızlı ve akıcı web siteleri yapıyoruz; müşteri size WhatsApp'tan ulaşır. Sıradan bir sitenin fiyatına.",
+    title: 'MJH Code · Dijital ajans: web siteleri, sistemler ve uygulamalar',
+    desc: "MJH Code, Gaziantep'te Muhammed'in yönettiği bir dijital ajans: hareketli ve 3D özel tasarım web siteleri, işletme sistemleri ve uygulamalar; her cihazda hızlı, müşteri size WhatsApp'tan ulaşır.",
     skip: 'İçeriğe geç',
-    nav: { works: 'Projelerim', why: 'Neden biz', services: 'Neler yapıyoruz', about: 'Hakkımızda', contact: 'İletişim' },
+    nav: { works: 'Projeler', why: 'Neden biz', services: 'Neler yapıyoruz', about: 'Hakkımızda', contact: 'İletişim' },
     cta: 'Sitenizi isteyin', up: 'Yukarı çık', menu: 'Menü',
     hero: {
-      scroll: 'Keşfetmek için kaydırın', cta2: 'Projelerimi görün',
+      scroll: 'Keşfetmek için kaydırın', cta2: 'Projelerimizi görün',
       ch: [
-        ['Web stüdyosu · Gaziantep', 'İnsanları durdurup baktıran bir web sitesi.', 'Özel tasarım, gerçek hareket ve 3D; hızlı kurulur, telefonda ve bilgisayarda akıcı çalışır.'],
+        ['Dijital ajans · Gaziantep', 'İnsanları durdurup baktıran bir web sitesi.', 'Özel tasarım, gerçek hareket ve 3D; hızlı kurulur, telefonda ve bilgisayarda akıcı çalışır.'],
         ['01 · Tasarım', 'Sizin için tasarlanır, hazır şablon değil.', 'Her sitenin kendi görünümü, hareketi ve kişiliği vardır; müşteriniz işletmenizi hatırlar.'],
         ['02 · Hız', 'Her cihazda hızlı ve akıcı.', 'Yalnızca gördüğünüz yüklenir; sayfa hızlı açılır, telefonda ve bilgisayarda akıcı kalır.'],
         ['03 · Sipariş', "Müşteriniz size WhatsApp'tan ulaşır.", 'Tek dokunuşla sipariş veya sorusu hazır bir mesaj olarak size gelir; karmaşık ödeme altyapısı yok.']
@@ -300,7 +325,7 @@ export const T = {
     pick: {
       kicker: 'Hızlı fikir', h2: 'İşletmeniz ne iş yapıyor?', sub: 'İşletmenizi seçin, size uygun site türünü önerelim.',
       build: 'Önerimiz', pkg: 'Paket', cta: "WhatsApp'tan başlayın", example: 'Örnek görün',
-      waMsg: 'Merhaba, {x} bir web sitesi istiyorum. MOHAMMED sayfasından yazıyorum.',
+      waMsg: 'Merhaba, {x} bir web sitesi istiyorum. MJH Code sayfasından yazıyorum.',
       items: {
         food: ['Restoran veya kafe', 'İştah açan ve sipariş alan bir site', ['Telefonda hızlı açılan, güzel fotoğraflı menü', 'Hazır WhatsApp mesajlı sipariş düğmesi', 'Konum, çalışma saatleri ve yol tarifi'], 'WhatsApp siparişli mağaza', 'bir restoran veya kafe için'],
         clinic: ['Klinik veya tıp merkezi', 'Hastaya güven veren ve randevu aldıran bir site', ['Temiz ve sakin bir tasarımla hizmetler ve ekip', 'Randevu: müşteri hizmeti ve saati seçer, size hazır bir mesaj gelir', 'İsterseniz birden çok dilde'], 'Küçük web sitesi + randevu', 'bir klinik veya tıp merkezi için'],
@@ -310,25 +335,26 @@ export const T = {
         edu: ['Okul veya eğitim', 'Anlatan ve kayıt alan bir site', ['Birden çok dil, dersler ve kayıt', 'Okulunuzu tanıtan video veya fotoğraflar', "WhatsApp'ta doğrudan iletişim"], 'Küçük web sitesi', 'bir okul veya eğitim merkezi için']
       }
     },
-    featured: { kicker: 'Seçilmiş işler', h2: 'Gurur duyduğumuz iki proje', more: 'Tüm projelerim' },
+    featured: { kicker: 'Seçilmiş işler', h2: 'Gurur duyduğumuz projeler', more: 'Tüm projeler' },
     works: {
-      kicker: 'Projelerim', h2: 'Yaptığımız her şey, gerçek hareketiyle', lead: 'Bir projenin üzerine gelin, içinden hızlı görüntüler izleyin; sonra “Daha fazla” ile hikâyesini okuyun ve fotoğraflarını görün.',
-      groups: { real: 'Gerçek projeler', show: 'Örnekler ve denemeler' },
-      open: 'Siteyi aç', more: 'Daha fazla', wip: 'Üzerinde çalışılıyor, henüz bitmedi', filters: { all: 'Tümü', real: 'Gerçek projeler', show: 'Örnekler' },
+      kicker: 'Projeler', h2: 'Yaptığımız her şey, gerçek hareketiyle', lead: 'Bir projenin üzerine gelin, içinden hızlı görüntüler izleyin; sonra “Daha fazla” ile hikâyesini okuyun ve fotoğraflarını görün.',
+      open: 'Siteyi aç', more: 'Daha fazla', wip: 'Üzerinde çalışılıyor, henüz bitmedi',
       items: {
         mozaik: ['Mozaik Ofset', 'Ambalaj ve baskı şirketi, Gaziantep', 'B2B bir şirket için tanıtım sitesi ve ürün kataloğu: kutular için 3D görüntüleyici, teklif talebi ve üç dil.'],
+        ftth: ['Fiber ağlar · Humus için FTTH planlayıcı', 'Telekom ağı planlama sistemi · Humus', 'Humus mahallelerinde fiber optik ağ planlamak için web tabanlı bir sistem: bina ve konut numaralandırma, dağıtım kutuları, borular ve kablolar, bir bölgenin otomatik tasarımı, sinyal kaybı hesabı, maliyetli metraj raporu ve AutoCAD ile Google Earth’e aktarım.'],
+        aircontrol: ['MJH AirControl · Bilgisayar el hareketiyle', 'Yapay zekâlı Windows uygulaması', 'Bilgisayarı kameranın önündeki el hareketleriyle yöneten bir uygulama: fare avucunuzu izler, eli kapatmak tıklar, uzun kapatmak sürükler, diğer el ses ve oynatma için işaret verir. Her şey cihazın içinde çalışır, hiçbir video kaydedilmez.'],
         sama: ['Sama Tadmor · Bir şehir yollarını yapay zekânın gözüyle görüyor', 'Yapay zekâlı uygulama ve kontrol paneli · Tedmür', 'Gönüllülerin telefonunda internetsiz çalışan bir yapay zekâ çukur, tümsek ve çatlakları öneriyor. Her bildirim fotoğrafı ve konumuyla canlı bir kontrol paneline düşüyor: harita, filtreler, PDF raporlar ve Telegram uyarıları.'],
-        erp: ['Altın Dokuma · Tüm hazır giyim fabrikası tek ekranda', 'Hazır giyim fabrikası için üretim yönetim sistemi', 'Hazır giyim fabrikasını yönetmek için bir ERP: günün rakamları, dikiş makinesi verimliliği (OEE), aşamalı üretim hattı, stok azalınca uyaran kumaş deposu ve aylık raporlar. Üç yetki düzeyi, üç dil, örnek veri.'],
+        erp: ['Altın Dokuma · Tüm hazır giyim fabrikası tek ekranda', 'Hazır giyim fabrikası için üretim yönetim sistemi', 'Hazır giyim fabrikasını yönetmek için bir ERP: günün rakamları, dikiş makinesi verimliliği (OEE), aşamalı üretim hattı, stok azalınca uyaran kumaş deposu ve aylık raporlar. Üç yetki düzeyi ve üç dil.'],
         chocolate: ['MH Chocolate', 'Evde çikolata üreticisi, Gaziantep', 'Sürüklenerek döndürülen 3D çikolata parçaları, özel sipariş oluşturucu ve hazır bir WhatsApp mesajıyla biten sepet. Telefonda akıcı çalışır.'],
         packaging: ['Ambalaj üreticisi web sitesi', 'Oluklu ambalaj, Gaziantep', 'Üç dilli bir site: kaydırdıkça katlanan kutu, ölçülerinize göre canlı kesim şablonu üreteci, ürün kataloğu ve WhatsApp teklif talebi. Tam deneyim masaüstünde.'],
         english: ['English Learning Platform', 'Eğitim platformu, kendi projemiz', "Arapça konuşanlar için A1'den C1'e İngilizce öğrenme sitesi: Arapça anlatımlı dilbilgisi, etkileşimli alıştırmalar ve ses kayıtları."],
-        tekton: ['TEKTON · تكتون', 'İnşaat şirketi web sitesi', 'Çizilmiş bir plandan ışıl ışıl bir binaya kaydırmalı hikâye: kule vincin altında yükselir, beton kürlenir ve kırılır, röntgen katmanları, maket masası ve şantiye laboratuvarı. Hâlâ yapım aşamasında. Tam deneyim masaüstünde.'],
-        verdara: ['VERDARA · فيردارا', 'Toptan tohum şirketi konsepti', 'Tohum ve tahılların 3D vitrini: kaydırdıkça tohum açılır, kök, filiz ve hasada dönüşür; 427 çeşitlik katalog mevsime göre değişir; fiyat talebi WhatsApp’tan gider. Dört dilli. Hâlâ yapım aşamasında; isimler ve çeşitler geçicidir. En iyi deneyim bilgisayarda.'],
-        perfume: ['MOHAMMED Parfum', 'Parfüm mağazası konsepti', '3D deneyimli bir mağaza hikâyesi: gerçekçi ışıklandırılmış şişeler, her koku için ayrı atmosfer, kokunun ciltte kalma süresi ve sepet. Tam deneyim masaüstünde.'],
-        hayyak: ['HAYYAK · حيّاك', 'Kahve kavurucusu konsepti', '3D bir kahve yolculuğu: kakuleden çekirdeğe, kavurma, öğütme, közdeki dallah ve sallanan bir fincan. Arapça, Türkçe ve İngilizce. Tam deneyim masaüstünde.'],
-        furniture: ['MOHAMMED Mobilia', 'Mobilya mağazası konsepti', 'Günün saatlerine göre değişen bir evde 3D gezinti: güneş pencerelerden geçer, parçalar gözünüzün önünde kurulur, kumaş ve ahşap anında değişir. Tam deneyim masaüstünde.'],
-        khayt: ['Khayt · خيط', 'Moda mağazası konsepti', 'Seçilen parçaya göre renklenen, Flutter ile yapılmış hafif ve güzel bir mağaza; telefonda hızlı.'],
-        hazem: ['Sürücü kursu web sitesi', 'Beş dilli konsept', 'Arapça, Almanca ve daha fazla dilde sürücü kursu sitesi: video girişli ana sayfa, dersler ve kayıt sistemi.']
+        tekton: ['TEKTON · تكتون', 'İnşaat şirketi web sitesi', 'Çizilmiş bir plandan ışıl ışıl bir binaya kaydırmalı hikâye: kule vincin altında yükselir, beton kürlenir ve kırılır, röntgen katmanları, maket masası ve şantiye laboratuvarı. Tam deneyim masaüstünde.'],
+        verdara: ['VERDARA · فيردارا', 'Toptan tohum şirketi', 'Tohum ve tahılların 3D vitrini: kaydırdıkça tohum açılır, kök, filiz ve hasada dönüşür; 427 çeşitlik katalog mevsime göre değişir; fiyat talebi WhatsApp’tan gider. Dört dilli. En iyi deneyim bilgisayarda.'],
+        perfume: ['MOHAMMED Parfum', 'Parfüm mağazası', '3D deneyimli bir mağaza hikâyesi: gerçekçi ışıklandırılmış şişeler, her koku için ayrı atmosfer, kokunun ciltte kalma süresi ve sepet. Tam deneyim masaüstünde.'],
+        hayyak: ['HAYYAK · حيّاك', 'Kahve kavurucusu', '3D bir kahve yolculuğu: kakuleden çekirdeğe, kavurma, öğütme, közdeki dallah ve sallanan bir fincan. Arapça, Türkçe ve İngilizce. Tam deneyim masaüstünde.'],
+        furniture: ['MOHAMMED Mobilia', 'Mobilya mağazası', 'Günün saatlerine göre değişen bir evde 3D gezinti: güneş pencerelerden geçer, parçalar gözünüzün önünde kurulur, kumaş ve ahşap anında değişir. Tam deneyim masaüstünde.'],
+        khayt: ['Khayt · خيط', 'Moda mağazası', 'Seçilen parçaya göre renklenen, Flutter ile yapılmış hafif ve güzel bir mağaza; telefonda hızlı.'],
+        hazem: ['Sürücü kursu web sitesi', 'Beş dilli web sitesi', 'Arapça, Almanca ve daha fazla dilde sürücü kursu sitesi: video girişli ana sayfa, dersler ve kayıt sistemi.']
       }
     },
     demos: {
@@ -366,11 +392,21 @@ export const T = {
       promise: 'Her soruya, ne kadar küçük olursa olsun yanıt veriyoruz.'
     },
     about: {
-      kicker: 'Hakkımızda', h2: "MOHAMMED'in arkasında",
-      p: ["MOHAMMED, Gaziantep'te Muhammed Elhuseyin tarafından yönetilen küçük bir stüdyo. Özel tasarımlı hızlı web siteleri yapıyoruz; bunların yanında Flutter ile mobil uygulamalar, işletmeler için yönetim sistemleri ve randevu sistemleri geliştiriyoruz.",
+      kicker: 'Hakkımızda', h1: "Muhammed'in yönettiği bir dijital ajans",
+      lead: "MJH Code, Gaziantep'te Muhammed'in bir grup arkadaşıyla birlikte yönettiği bir dijital ajans. Web siteleri, sistemler ve uygulamalar yapıyor; işletme sahibinin yanında ilk fikirden teslimata ve sonrasına kadar duruyoruz.",
+      videoT: 'Bir dakikada bizi tanıyın', videoP: 'Kendi yaptığımız kısa bir film: kim olduğumuz, ne yaptığımız ve neden böyle çalıştığımız.',
+      storyT: 'Hikâyemiz',
+      p: ["MJH Code, programlama tutkusunu paylaşan bir grup arkadaş olarak başladı ve Gaziantep'ten online çalışan bir dijital ajansa dönüştü. Ekipte yazılım mühendisliğinde güçlü bir deneyim ve onu tamamlayan uzmanlıklar var: video kurgu ve prodüksiyon, dijital pazarlama.",
+        "Hareketli ve 3D özel tasarım web siteleri, siparişleri WhatsApp'tan size ulaşan mağazalar, fabrikalar ve şirketler için yönetim sistemleri, telefon ve bilgisayar uygulamaları, fiber optik ağ planlama gibi mühendislik sistemleri ve yapay zekâlı yazılımlar geliştiriyoruz.",
+        'Dürüst tavsiyenin satıştan önce geldiğine inanıyoruz: işletme sahiplerini bedelini ödemeden önce sık yapılan hatalara karşı uyarıyor, herhangi bir yazılımcıya ne sormaları gerektiğini söylüyor ve her adımı sade bir dille anlatıyoruz.',
         'Akıcı bir deneyimi ve rahat, güzel bir arayüzü (UI / UX) çok önemsiyoruz; çünkü müşteriniz işletmenizi telefonunda birkaç saniyede değerlendirir. Bu yüzden küçük ayrıntılara özen gösteriyoruz: hız, hareket, renk ve size ulaşmanın kolaylığı.'],
-      role: 'Geliştirici ve tasarımcı, Gaziantep',
-      chips: ['Özel tasarımlı siteler', 'Mobil uygulamalar (Flutter)', "Web'de 3D", 'İşletme sistemleri', 'Randevu sistemleri', 'UI / UX']
+      valuesT: 'Nasıl çalışıyoruz',
+      values: [['Satıştan önce tavsiye', 'İstediğinizden daha basit ve ucuz olsa bile işinize gerçekten uyanı söyleriz.'], ['Size özel kod', 'Hazır şablon yok: her proje hafif, hızlı ve geliştirilebilir olacak şekilde yapılır.'], ['Tam şeffaflık', 'Net fiyat ve net aşamalar; alan adı ve içerik sizindir.'], ['Teslimattan sonra da yanınızda', 'Teslimattan önce ve sonra, ne kadar küçük olursa olsun her soruya yanıt veririz.']],
+      servT: 'Neler yapıyoruz',
+      chips: ['Özel tasarımlı siteler', 'WhatsApp siparişli mağazalar', "Web'de 3D", 'İşletme sistemleri', 'Mobil uygulamalar (Flutter)', 'Yapay zekâlı yazılımlar', 'Mühendislik sistemleri ve haritalar', 'Video kurgu', 'Dijital pazarlama', 'UI / UX'],
+      leadT: 'Ekip lideri', role: 'Kurucu ve ekip lideri · Gaziantep',
+      workT: 'Seçilmiş işler', ctaT: 'Bir fikriniz ya da projeniz mi var?', ctaP: 'Bize tek satır yazın; taahhüt olmadan net bir fikir ve net bir fiyatla dönelim.',
+      title: 'Hakkımızda · MJH Code', desc: "MJH Code'u tanıyın: Gaziantep'te Muhammed'in yönettiği, web siteleri, sistemler ve uygulamalar yapan dijital ajans; ekip hakkında kısa bir filmle."
     },
     services: {
       kicker: 'Neler yapıyoruz', h2: 'Tek sayfadan mağazaya',
@@ -384,12 +420,12 @@ export const T = {
     },
     contact: {
       kicker: 'İletişim', h2: 'Bize işletmenizi anlatın', lead: 'İşletmeniz hakkında kısa bir not gönderin; taahhüt olmadan sitenize dair net bir fikirle dönelim.',
-      linkedin: 'LinkedIn', instagram: 'Instagram', wa: "WhatsApp'tan yazın", waTip: 'Bize yazın', waMsg: 'Merhaba, işletmem için bir web sitesi istiyorum. MOHAMMED sayfasından yazıyorum.'
+      linkedin: 'LinkedIn', instagram: 'Instagram', wa: "WhatsApp'tan yazın", waTip: 'Bize yazın', waMsg: 'Merhaba, işletmem için bir web sitesi istiyorum. MJH Code sayfasından yazıyorum.'
     },
     footer: { tag: 'İlk bakışta etkileyen web siteleri.', rights: 'Tüm hakları saklıdır', credit: 'Tasarım ve geliştirme:' },
-    list: { kicker: 'Projelerim', h2: 'Tüm projeler', back: 'Ana sayfa', empty: '' },
+    list: { kicker: 'Projeler', h2: 'Tüm projeler', back: 'Ana sayfa', empty: '' },
     case: {
-      back: 'Tüm projeler', open: 'Siteyi aç', ask: 'Böyle bir site istiyorum', real: 'Gerçek proje', show: 'Örnek', wip: 'Üzerinde çalışılıyor, henüz bitmedi',
+      back: 'Tüm projeler', open: 'Siteyi aç', ask: 'Böyle bir site istiyorum', wip: 'Üzerinde çalışılıyor, henüz bitmedi',
       facts: { type: 'Tür', year: 'Yıl', role: 'Rolümüz', langs: 'Diller', stack: 'Teknolojiler' }, role: 'Tasarım ve yazılım',
       about: 'Proje hakkında', inside: 'İçinde neler var', phones: 'Telefonda', highlights: 'Öne çıkanlar', more: 'Diğer projeler', prev: 'Önceki', next: 'Sonraki',
       ctaT: 'Bu seviyede bir site ister misiniz?', ctaP: 'İşletmenizi anlatın, taahhüt olmadan net bir fikir ve net bir fiyatla dönelim.', close: 'Kapat', kinds: { motion: 'Hareket', model: '3D model', cursor: 'İmleç', ui: 'Arayüz', lang: 'Diller', phone: 'Mobil' },

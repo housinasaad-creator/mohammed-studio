@@ -1,4 +1,4 @@
-/* الصفحة الرئيسية: هيرو ثلاثي الأبعاد مع التمرير، ما نشاطك، مشروعان مختاران، عيّنات الحركة، لماذا نحن، الكود، الخدمات، التواصل. المحتوى مرئي حتى لو تعطّل أي مراقب. */
+/* الصفحة الرئيسية: هيرو ثلاثي الأبعاد مع التمرير، ما نشاطك، مشاريع مختارة، عيّنات الحركة، لماذا نحن، الكود، الخدمات، التواصل. المحتوى مرئي حتى لو تعطّل أي مراقب. */
 import { CONFIG, WORKS, FEATURED, PICK } from './content.js';
 import { $, $$, esc, shell, href, waUrl, ICON, reduced, saveData, lazyMedia, tr, lang, deviceTier } from './shared.js';
 import { workCard } from './cards.js';
@@ -118,8 +118,6 @@ function render(t, lg) {
   svc.render(t);
   const p = t.steps; $('#pKicker').textContent = p.kicker; $('#pH2').textContent = p.h2; $('#pPromise').textContent = p.promise;
   $('#pList').innerHTML = p.items.map(([n, dd], i) => `<li class="rv" style="--d:${i * .07}s"><h3>${esc(n)}</h3><p>${esc(dd)}</p></li>`).join('');
-  const ab = t.about; $('#aKicker').textContent = ab.kicker; $('#aH2').textContent = ab.h2; $('#aText').innerHTML = ab.p.map((x) => `<p>${esc(x)}</p>`).join('');
-  $('#aName').textContent = CONFIG.CREDIT; $('#aRole').textContent = ab.role; $('#aChips').innerHTML = ab.chips.map((x) => `<span>${esc(x)}</span>`).join('');
   const c = t.contact; $('#cKicker').textContent = c.kicker; $('#cH2').textContent = c.h2; $('#cLead').textContent = c.lead;
   const wu = waUrl(c.waMsg);
   $('#cBtns').innerHTML = (CONFIG.WA_NUMBER ? `<a class="btn btn-lg" href="${esc(wu)}" target="_blank" rel="noopener"><span class="bi ico-wa">${ICON.wa}</span>${esc(c.wa)}</a>` : '')
@@ -128,7 +126,7 @@ function render(t, lg) {
   $('#cTel').innerHTML = CONFIG.WA_NUMBER ? `<a dir="ltr" href="${esc(wu)}" target="_blank" rel="noopener">${esc(CONFIG.WA_SHOW)}</a>` : '';
   heroLayout();
 }
-shell({ active: '', render, spy: ['why', 'services', 'about', 'contact'], hideFabAt: 'contact' });
+shell({ active: '', render, spy: ['why', 'services', 'contact'], hideFabAt: 'contact' });
 if ('IntersectionObserver' in window) {
   new IntersectionObserver(([e]) => { pickOn = e.isIntersecting; }, { rootMargin: '0px' }).observe($('#pick'));
   new IntersectionObserver(([e]) => $('#wfx').classList.toggle('off', !e.isIntersecting), { rootMargin: '200px' }).observe($('#featured'));

@@ -1,4 +1,4 @@
-/* مشترك بين صفحات الاستوديو: اللغة، الرأس والتذييل، زرّا واتساب والصعود، وتحميل الوسائط عند ظهورها فقط. بلا مكتبات. */
+/* مشترك بين صفحات MJH Code: اللغة، الرأس والتذييل، زرّا واتساب والصعود، وتحميل الوسائط عند ظهورها فقط. بلا مكتبات. */
 import { CONFIG, T } from './content.js';
 
 export const $ = (s, r = document) => r.querySelector(s);
@@ -39,12 +39,12 @@ export const ICON = {
   check: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'
 };
 
-const NAV = [['works', 'projects.html', ''], ['why', 'index.html', 'why'], ['services', 'index.html', 'services'], ['about', 'index.html', 'about'], ['contact', 'index.html', 'contact']];
+const NAV = [['works', 'projects.html', ''], ['why', 'index.html', 'why'], ['services', 'index.html', 'services'], ['about', 'about.html', ''], ['contact', 'index.html', 'contact']];
 
 /* الرأس يُبنى مرة واحدة (كي لا يُقطع انزلاق مبدّل اللغة)، وتُحدَّث نصوصه عند تبديل اللغة */
 function buildHeader() {
   $('#hdr').innerHTML = `<div class="wrap hdr-in">
-    <a class="logo" id="logo" href="index.html" aria-label="MOHAMMED"><img class="logo-mark" src="assets/logo-mark.png" width="217" height="128" alt=""><span class="logo-t"><b>MOHAMMED</b><small>Web Studio</small></span></a>
+    <a class="logo" id="logo" href="index.html" aria-label="MJH Code"><img class="logo-mark" src="assets/logo-mark.png" width="217" height="128" alt=""><span class="logo-t"><b>MJH Code</b><small>Digital Agency</small></span></a>
     <nav class="nav" id="nav" aria-label="main"></nav>
     <div class="hdr-r">
       <div class="langs" id="langs" role="group" aria-label="Language"><i class="thumb"></i>${LANGS.map((k) => `<button type="button" data-l="${k}" lang="${k}" aria-label="${esc(T[k].name)}">${T[k].code}</button>`).join('')}</div>
@@ -114,13 +114,23 @@ export function lazyMedia(scope = document) {
 }
 document.addEventListener('visibilitychange', () => $$('video[data-lm="1"]').forEach((v) => { if (document.hidden) v.pause(); else if (v.__in && v.getAttribute('src') && !v.dataset.hold) v.play().catch(() => {}); }));
 
+/* روابط البحث: canonical لكل صفحة ونسخها بالعربية والإنجليزية والتركية (hreflang) بعناوين كاملة */
+export const SITE = 'https://housinasaad-creator.github.io/mohammed-studio/';
+function seoLinks() {
+  const page = location.pathname.split('/').pop() || 'index.html', p = new URLSearchParams(location.search), id = p.get('id');
+  const url = (lg) => { const q = new URLSearchParams(); if (id) q.set('id', id); if (lg && lg !== CONFIG.DEFAULT_LANG) q.set('lang', lg); const s = q.toString(); return SITE + (page === 'index.html' ? '' : page) + (s ? '?' + s : ''); };
+  const link = (rel, href, hl) => { const sel = hl ? `link[rel="${rel}"][hreflang="${hl}"]` : `link[rel="${rel}"]:not([hreflang])`; let l = $(sel); if (!l) { l = document.createElement('link'); l.rel = rel; hl && (l.hreflang = hl); document.head.appendChild(l); } l.href = href; };
+  link('canonical', url(lang));
+  LANGS.forEach((k) => link('alternate', url(k), T[k].lang)); link('alternate', url(CONFIG.DEFAULT_LANG), 'x-default');
+}
+
 /* shell: يرسم الرأس والتذييل والأزرار العائمة ويربط تبديل اللغة. render(t, lang, instant) يُستدعى للمحتوى، title(t) لعنوان الصفحة */
-export function shell({ active = '', render, title, hideFabAt = '', spy = [] }) {
+export function shell({ active = '', render, title, desc, hideFabAt = '', spy = [] }) {
   buildHeader(); labelHeader(active); buildFooter(); buildFabs();
   const apply = (instant) => {
     const t = tr(); root.lang = t.lang; root.dir = t.dir;
     document.title = title ? title(t) : t.title;
-    const md = $('meta[name="description"]'); md && (md.content = t.desc);
+    const md = $('meta[name="description"]'); md && (md.content = desc ? desc(t) : t.desc); seoLinks();
     $('#skip').textContent = t.skip;
     labelHeader(active); buildFooter(); buildFabs(); watchFab(hideFabAt);
     render && render(t, lang, instant);

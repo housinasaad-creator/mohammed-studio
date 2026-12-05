@@ -78,3 +78,21 @@ html[lang="ar"] .cfacts dd, html[lang="ar"] .kb, html[lang="ar"] .pn b, html[lan
 .lb-x { position: absolute; top: 16px; right: 16px; z-index: 2; } body.lb-on { overflow: hidden; }
 @media (max-width: 640px) { .lb { grid-template-columns: 1fr; grid-template-rows: 1fr auto; padding: 14px; } .lb-n { position: absolute; bottom: 14px; } .lb-p { left: 14px; } .lb-nx { right: 14px; } .lb-f img { max-height: calc(100svh - 170px); } .lb-f figcaption { padding-bottom: 66px; } }
 @media (prefers-reduced-motion: reduce) { .lb, .gi-b, .gi-b img, .phf, .pn { animation: none; transition: none; } }
+
+/* صفحة «من نحن» */
+.ab-story { display: grid; grid-template-columns: minmax(260px, 380px) 1fr; gap: 64px; align-items: start; }
+.ab-film { margin: 0; display: grid; gap: 16px; position: sticky; top: calc(var(--hdr) + 24px); }
+.ab-phone { aspect-ratio: 9 / 16; border: 6px solid #000; border-radius: 34px; overflow: hidden; background: var(--ink); box-shadow: 0 0 0 2px rgba(255, 255, 255, .2), 10px 10px 0 var(--coral); }
+.ab-phone video { width: 100%; height: 100%; object-fit: cover; display: block; background: var(--ink); }
+.ab-film figcaption { display: grid; gap: 2px; } .ab-film figcaption b { font-size: 1.1rem; } .ab-film figcaption span { color: var(--text2); font-size: .98rem; text-wrap: pretty; }
+.ab-text .about-text { margin-top: 18px; gap: 18px; max-width: 40em; } .ab-text .about-text p { font-size: 1.12rem; }
+.ab-vals { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; counter-reset: v; }
+.ab-vals li { counter-increment: v; background: var(--card); border: 2px solid var(--edge); border-radius: var(--r); padding: 26px 22px 24px; box-shadow: 5px 5px 0 var(--sh); }
+.ab-vals li::before { content: '0' counter(v); display: block; color: var(--coral); font-weight: 700; font-size: .95rem; margin-bottom: 10px; }
+.ab-vals h3 { font-size: 1.2rem; line-height: 1.35; } .ab-vals p { margin-top: 8px; color: var(--text2); text-wrap: pretty; }
+.about-card .lt { margin-top: 18px; color: var(--coral); font-weight: 700; font-size: .9rem; } .about-card .h3 { margin-top: 2px; font-size: 1.35rem; font-weight: 700; }
+.page-about .chips-ink { margin-top: 18px; } .page-about .chips-ink span { font-size: .98rem; padding: 6px 16px; }
+html[lang="ar"] :is(.ab-film figcaption b, .ab-film figcaption span, .ab-vals h3, .ab-vals p, .about-card .lt, .about-card .role, .chips span) { unicode-bidi: plaintext; text-align: left; }
+@media (max-width: 1020px) { .ab-vals { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 860px) { .ab-story { grid-template-columns: 1fr; gap: 40px; } .ab-film { position: static; max-width: 360px; } }
+@media (max-width: 560px) { .ab-vals { grid-template-columns: 1fr; } }
