@@ -110,7 +110,7 @@ function render(t, lg) {
   demos && demos.destroy(); demos = mountDemos($('#dGrid'), t, (id) => href('work.html', { id })); window.__demos = demos;
   const y = t.why; $('#yKicker').textContent = y.kicker; $('#yH2').textContent = y.h2;
   $('#yTable').innerHTML = `<div class="why-head" role="row"><span role="columnheader"></span><b role="columnheader">${esc(y.cols[0])}</b><b class="us" role="columnheader">${esc(y.cols[1])}</b></div>`
-    + y.rows.map(([a, b, c]) => `<div class="why-row" role="row"><h3 role="rowheader">${esc(a)}</h3><p class="oth" role="cell" data-c="${esc(y.cols[0])}">${esc(b)}</p><p class="us" role="cell" data-c="${esc(y.cols[1])}"><i>${ICON.check}</i><span>${esc(c)}</span></p></div>`).join('');
+    + y.rows.map(([a, b, c]) => `<div class="why-row" role="row"><div role="rowheader"><h3>${esc(a)}</h3></div><p class="oth" role="cell" data-c="${esc(y.cols[0])}">${esc(b)}</p><p class="us" role="cell" data-c="${esc(y.cols[1])}"><i>${ICON.check}</i><span>${esc(c)}</span></p></div>`).join('');
   $('#yPriceT').textContent = y.priceT; $('#yPriceP').textContent = y.priceP; $('#yChT').textContent = y.challengeT; $('#yChP').textContent = y.challengeP; $('#yCta').textContent = y.cta; $('#yCta').href = '#contact';
   const c0 = t.prog; $('#cdKicker').textContent = c0.kicker; $('#cdH2').textContent = c0.h2; $('#cdSub').textContent = c0.sub;
   $('#cdPts').innerHTML = c0.points.map((x) => `<li><i>${ICON.check}</i><span>${esc(x)}</span></li>`).join(''); $('#cdChips').innerHTML = c0.chips.map((x) => `<span>${esc(x)}</span>`).join('');

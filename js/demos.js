@@ -271,15 +271,15 @@ export function mountDemos(grid, t, linkOf) {
     <div class="demo-bar"><button type="button" class="pl pl-i" aria-label="${esc(bd.play)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5v14l11-7z"/><path class="i-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
       <div class="bst-row" role="group" aria-label="${esc(bd.t)}">${['<path d="M4 5h16v4H4zM4 12h7v7H4zM14 12h6v7h-6z"/>', '<path d="M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"/>', '<path d="M6 3l12 8-5.2 1.4L10 18z"/>', '<path d="M12 3c3 2 5 5 5 9l-2 3H9l-2-3c0-4 2-7 5-9zM9 15l-2 4 3-1M15 15l2 4-3-1"/><circle cx="12" cy="10" r="1.6"/>'].map((ic, i) => `<button type="button" class="bst" aria-label="${esc(bd.stages[i])}"><svg viewBox="0 0 24 24" aria-hidden="true">${ic}</svg></button>`).join('')}</div>
       <div class="rng-w rng-build">${range(0, 100, 0, .1, bd.p)}</div></div></article>
-  <article class="demo rv" data-k="coffee"><div class="demo-stage"><canvas aria-hidden="true"></canvas></div><div class="demo-body"><span class="dn">01</span><h3>${esc(a.t)}</h3><p>${esc(a.p)}</p>
+  <article class="demo rv" data-k="coffee"><div class="demo-stage"><canvas aria-hidden="true"></canvas></div><div class="demo-body"><span class="dn" data-n="01" aria-hidden="true"></span><h3>${esc(a.t)}</h3><p>${esc(a.p)}</p>
     <div class="dv"><b><span class="dv-n">150</span><i>${esc(a.unit)}</i></b><span class="dv-s"></span></div>
     <div class="rng-w rng-coffee">${range(150, 240, 150, 1, a.t)}<i class="mk" style="--x:51.1%"></i><i class="mk" style="--x:82.2%"></i></div>
     <div class="cks"><span class="ck-i">${esc(a.c1)}</span><span class="ck-i">${esc(a.c2)}</span></div><a class="demo-link" href="${esc(linkOf('hayyak'))}">${esc(d.see)}<span class="bi">${ICON.arrow}</span></a></div></article>
-  <article class="demo rv" style="--d:.08s" data-k="perfume"><div class="demo-stage"><canvas aria-hidden="true"></canvas></div><div class="demo-body"><span class="dn">02</span><h3>${esc(p.t)}</h3><p>${esc(p.p)}</p>
+  <article class="demo rv" style="--d:.08s" data-k="perfume"><div class="demo-stage"><canvas aria-hidden="true"></canvas></div><div class="demo-body"><span class="dn" data-n="02" aria-hidden="true"></span><h3>${esc(p.t)}</h3><p>${esc(p.p)}</p>
     <div class="dv"><b><span class="dv-n">00</span><i>${esc(p.hours)}</i></b><button type="button" class="pl" aria-label="${esc(p.play)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5v14l11-7z"/><path class="i-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg><span>${esc(p.play)}</span></button></div>
     <div class="rng-w rng-perf">${range(0, 12, 0, .05, p.t)}</div>
     <ul class="notes">${p.notes.map((n, i) => `<li><i style="background:${['#ffcf6e', '#ff6f91', '#d29a52'][i]}"></i>${esc(n)}</li>`).join('')}</ul><a class="demo-link" href="${esc(linkOf('perfume'))}">${esc(d.see)}<span class="bi">${ICON.arrow}</span></a></div></article>
-  <article class="demo rv" style="--d:.16s" data-k="choco"><div class="demo-stage"><canvas aria-hidden="true"></canvas></div><div class="demo-body"><span class="dn">03</span><h3>${esc(ch.t)}</h3><p>${esc(ch.p)}</p>
+  <article class="demo rv" style="--d:.16s" data-k="choco"><div class="demo-stage"><canvas aria-hidden="true"></canvas></div><div class="demo-body"><span class="dn" data-n="03" aria-hidden="true"></span><h3>${esc(ch.t)}</h3><p>${esc(ch.p)}</p>
     <div class="dv"><b><span class="dv-n">20</span><i>${esc(ch.unit)}</i></b><span class="dv-s"></span></div>
     <div class="rng-w rng-choco">${range(20, 45, 20, .5, ch.t)}</div>
     <a class="demo-link" href="${esc(linkOf('chocolate'))}">${esc(d.see)}<span class="bi">${ICON.arrow}</span></a></div></article>`;
