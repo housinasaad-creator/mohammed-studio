@@ -71,7 +71,7 @@ h2 { font-size: clamp(1.8rem, 3.6vw, 2.7rem); line-height: 1.22; font-weight: 70
 .shot .ph img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
 .body { padding: 24px 26px 28px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
 .body .who { color: var(--coral-d); font-weight: 700; font-size: .88rem; }
-.body h4 { font-size: 1.55rem; line-height: 1.2; font-weight: 700; }
+.body .wt { font-size: 1.55rem; line-height: 1.2; font-weight: 700; }
 .body p { color: var(--text2); font-size: .98rem; flex: 1; text-wrap: pretty; margin-top: 4px; }
 .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 16px; } .tags span { font-size: .8rem; font-weight: 500; border: 1.5px solid var(--edge); border-radius: 999px; padding: 2px 12px; }
 .body .btn { align-self: flex-start; }
@@ -171,7 +171,7 @@ h2 { font-size: clamp(1.8rem, 3.6vw, 2.7rem); line-height: 1.22; font-weight: 70
 .langs { position: relative; display: flex; padding: 3px; border: 1.5px solid rgba(255, 255, 255, .3); border-radius: 13px; background: rgba(255, 255, 255, .06); }
 .langs .thumb { position: absolute; top: 3px; bottom: 3px; left: 3px; width: 40px; border-radius: 10px; background: var(--coral); translate: calc(var(--i, 0) * 40px) 0; transition: translate .6s cubic-bezier(.34, 1.7, .5, 1); }
 .langs button { position: relative; z-index: 1; width: 40px; height: 30px; border: 0; background: transparent; font-weight: 700; font-size: .8rem; letter-spacing: .06em; color: var(--on-ink2); border-radius: 10px; transition: color .25s; }
-.langs button:hover { color: var(--on-ink); } .langs button.on { color: var(--fg); }
+.langs button:hover { color: var(--on-ink); } .langs button.on { color: var(--on-coral); background: var(--coral); transition: color .25s, background-color 0s .4s; }
 .langs button.flip { animation: flipc .55s var(--ease); }
 @keyframes flipc { 0% { transform: perspective(160px) rotateX(0); } 45% { transform: perspective(160px) rotateX(-90deg); } 55% { transform: perspective(160px) rotateX(90deg); } 100% { transform: perspective(160px) rotateX(0); } }
 .hdr { view-transition-name: hdr; }

@@ -7,7 +7,7 @@ function render(t) {
   const w = t.works, vis = WORKS.filter((x) => !x.hidden);
   $('#pBack').innerHTML = `<span class="bi">${ICON.back}</span>${esc(t.list.back)}`; $('#pBack').href = href('index.html');
   $('#pKick').textContent = w.kicker; $('#pH1').textContent = w.h2; $('#pLead').textContent = w.lead;
-  $('#wAll').innerHTML = vis.map((x, i) => workCard(x, t, i)).join('');
+  $('#wAll').innerHTML = vis.map((x, i) => workCard(x, t, i, 2)).join('');
   const c = t.contact, cs = t.case; $('#cKicker').textContent = c.kicker; $('#cH2').textContent = cs.ctaT; $('#cLead').textContent = cs.ctaP;
   const wu = waUrl(c.waMsg);
   $('#cBtns').innerHTML = (CONFIG.WA_NUMBER ? `<a class="btn btn-lg" href="${esc(wu)}" target="_blank" rel="noopener"><span class="bi ico-wa">${ICON.wa}</span>${esc(c.wa)}</a>` : '')
